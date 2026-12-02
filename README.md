@@ -5,8 +5,8 @@
 <table>
 <tr>
 <td><img src="assets/now1.svg" alt="Agents with their own computers"/></td>
-<td><img src="assets/now2.svg" alt="Offline-first games"/></td>
-<td><img src="assets/now3.svg" alt="Markets, understood"/></td>
+<td><img src="assets/now2.svg" alt="Extensive DevOps"/></td>
+<td><img src="assets/now3.svg" alt="C++ and quant"/></td>
 </tr>
 </table>
 

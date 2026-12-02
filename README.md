@@ -1,28 +1,68 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Datt%20Dixit&fontColor=ffffff&fontSize=52&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=260&section=header&text=Datt%20Dixit&fontColor=ffffff&fontSize=72&fontAlign=50&fontAlignY=45&desc=Simple%20is%20hard.%20Worth%20it.&descSize=22&descAlignY=68&descColor=8e8e93" width="100%"/>
+
+<br/>
+
+<h3 align="center">Build less. Make it matter.</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Building+infra+for+AI+agents;Quant+%26+market+systems;Backend+%E2%80%A2+Reliability+%E2%80%A2+Games" alt="typing"/>
+  Agent infrastructure&nbsp;&nbsp;·&nbsp;&nbsp;Quant systems&nbsp;&nbsp;·&nbsp;&nbsp;Games
 </p>
 
-I build backend systems, trading/quant tooling, and AI-agent infrastructure.
+<br/>
+<br/>
 
-## What I'm working on
-- 🤖 **Agent infrastructure** – giving AI agents their own sandboxed computers, with full observability
-- 🎮 **Offline-first games** on a shared platform
-- 📈 **Quant & market systems** – order books, options pricing, sentiment-driven strategies
+<h2 align="center">Now</h2>
 
-## Selected public projects
-| Project | What it is |
-|---|---|
-| [reliable-http-service](https://github.com/DattDixit/reliable-http-service) | Reliability-focused HTTP service |
-| [Orderbook-engine](https://github.com/DattDixit/Orderbook-engine) | Limit order book matching engine |
-| [NIFTY-50 Options Pricing](https://github.com/DattDixit/NIFTY-50-Options-Pricing-using-Black-Scholes-and-Monte-Carlo-Simulation) | Black-Scholes and Monte Carlo pricing for NIFTY-50 options |
-| [unsupervised_learning_trading_algorithm](https://github.com/DattDixit/unsupervised_learning_trading_algorithm) | Unsupervised-learning trading strategy |
-| [twitter_sentiment_investing](https://github.com/DattDixit/twitter_sentiment_investing) | Sentiment-based investing signals |
-| [devops1](https://github.com/DattDixit/devops1) / [pageview-k8s-test](https://github.com/DattDixit/pageview-k8s-test) | CI/CD and Kubernetes demos |
+<p align="center">
+  <b>Agents, each with a computer of their own.</b><br/>
+  <sub>Sandboxed. Observable. Nothing hidden.</sub>
+</p>
 
-## Tech
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+<p align="center">
+  <b>Games that work without the internet.</b><br/>
+  <sub>Offline-first, on one shared platform.</sub>
+</p>
+
+<p align="center">
+  <b>Markets, understood.</b><br/>
+  <sub>Order books. Options pricing. Signals.</sub>
+</p>
+
+<br/>
+<br/>
+
+<h2 align="center">Work</h2>
+
+<p align="center">
+  <a href="https://github.com/DattDixit/reliable-http-service"><b>reliable-http-service</b></a><br/>
+  <sub>An HTTP service built to not fall over.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DattDixit/Orderbook-engine"><b>Orderbook-engine</b></a><br/>
+  <sub>A limit order book matching engine.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DattDixit/NIFTY-50-Options-Pricing-using-Black-Scholes-and-Monte-Carlo-Simulation"><b>NIFTY-50 Options Pricing</b></a><br/>
+  <sub>Black-Scholes and Monte Carlo, side by side.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DattDixit/unsupervised_learning_trading_algorithm"><b>Unsupervised Trading Algorithm</b></a><br/>
+  <sub>Let the data find the strategy.</sub>
+</p>
+
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-Docker-000000?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-Kubernetes-000000?style=flat-square&logo=kubernetes&logoColor=white"/>
+</p>
+
+<p align="center"><sub><i>Stay hungry. Stay foolish.</i></sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&section=footer" width="100%"/>

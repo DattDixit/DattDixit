@@ -26,6 +26,3 @@ I build backend systems, trading/quant tooling, and AI-agent infrastructure.
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-
-## Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=DattDixit&show_icons=true&hide_border=true)

@@ -2,6 +2,8 @@
 
 <img src="assets/hero.svg" width="100%" alt="Datt Dixit"/>
 
+<a href="https://dattdixit.github.io/"><b>🌐 dattdixit.github.io</b></a>
+
 <table>
 <tr>
 <td><img src="assets/now1.svg" alt="Agents with their own computers"/></td>
